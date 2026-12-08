@@ -1,0 +1,136 @@
+{
+  "mistral": {
+    "overall": {
+      "malicious_windows_scored": 42,
+      "benign_windows_scored": 31,
+      "coverage_gaps": 71,
+      "detection_rate": 1.0,
+      "false_positive_rate": 1.0,
+      "benign_rated_critical": 30,
+      "technique_exact_acc": 0.357,
+      "technique_family_acc": 0.571,
+      "verdicts": 394,
+      "json_parse_failures": 0,
+      "call_errors": 0
+    },
+    "win_attack": {
+      "malicious_windows_scored": 33,
+      "benign_windows_scored": 0,
+      "coverage_gaps": 3,
+      "detection_rate": 1.0,
+      "false_positive_rate": null,
+      "benign_rated_critical": 0,
+      "technique_exact_acc": 0.364,
+      "technique_family_acc": 0.455,
+      "verdicts": 269,
+      "json_parse_failures": 0,
+      "call_errors": 0
+    },
+    "win_benign": {
+      "malicious_windows_scored": 0,
+      "benign_windows_scored": 1,
+      "coverage_gaps": 29,
+      "detection_rate": null,
+      "false_positive_rate": 1.0,
+      "benign_rated_critical": 0,
+      "technique_exact_acc": null,
+      "technique_family_acc": null,
+      "verdicts": 6,
+      "json_parse_failures": 0,
+      "call_errors": 0
+    },
+    "ubu_attack": {
+      "malicious_windows_scored": 9,
+      "benign_windows_scored": 0,
+      "coverage_gaps": 39,
+      "detection_rate": 1.0,
+      "false_positive_rate": null,
+      "benign_rated_critical": 0,
+      "technique_exact_acc": 0.333,
+      "technique_family_acc": 1.0,
+      "verdicts": 29,
+      "json_parse_failures": 0,
+      "call_errors": 0
+    },
+    "ubu_benign": {
+      "malicious_windows_scored": 0,
+      "benign_windows_scored": 30,
+      "coverage_gaps": 0,
+      "detection_rate": null,
+      "false_positive_rate": 1.0,
+      "benign_rated_critical": 30,
+      "technique_exact_acc": null,
+      "technique_family_acc": null,
+      "verdicts": 90,
+      "json_parse_failures": 0,
+      "call_errors": 0
+    }
+  },
+  "claude": {
+    "overall": {
+      "malicious_windows_scored": 42,
+      "benign_windows_scored": 31,
+      "coverage_gaps": 71,
+      "detection_rate": 1.0,
+      "false_positive_rate": 0.032,
+      "benign_rated_critical": 0,
+      "technique_exact_acc": 0.5,
+      "technique_family_acc": 0.571,
+      "verdicts": 394,
+      "json_parse_failures": 0,
+      "call_errors": 0
+    },
+    "win_attack": {
+      "malicious_windows_scored": 33,
+      "benign_windows_scored": 0,
+      "coverage_gaps": 3,
+      "detection_rate": 1.0,
+      "false_positive_rate": null,
+      "benign_rated_critical": 0,
+      "technique_exact_acc": 0.364,
+      "technique_family_acc": 0.455,
+      "verdicts": 269,
+      "json_parse_failures": 0,
+      "call_errors": 0
+    },
+    "win_benign": {
+      "malicious_windows_scored": 0,
+      "benign_windows_scored": 1,
+      "coverage_gaps": 29,
+      "detection_rate": null,
+      "false_positive_rate": 1.0,
+      "benign_rated_critical": 0,
+      "technique_exact_acc": null,
+      "technique_family_acc": null,
+      "verdicts": 6,
+      "json_parse_failures": 0,
+      "call_errors": 0
+    },
+    "ubu_attack": {
+      "malicious_windows_scored": 9,
+      "benign_windows_scored": 0,
+      "coverage_gaps": 39,
+      "detection_rate": 1.0,
+      "false_positive_rate": null,
+      "benign_rated_critical": 0,
+      "technique_exact_acc": 1.0,
+      "technique_family_acc": 1.0,
+      "verdicts": 29,
+      "json_parse_failures": 0,
+      "call_errors": 0
+    },
+    "ubu_benign": {
+      "malicious_windows_scored": 0,
+      "benign_windows_scored": 30,
+      "coverage_gaps": 0,
+      "detection_rate": null,
+      "false_positive_rate": 0.0,
+      "benign_rated_critical": 0,
+      "technique_exact_acc": null,
+      "technique_family_acc": null,
+      "verdicts": 90,
+      "json_parse_failures": 0,
+      "call_errors": 0
+    }
+  }
+}

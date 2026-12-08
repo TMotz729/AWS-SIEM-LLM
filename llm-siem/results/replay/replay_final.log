@@ -1,0 +1,36 @@
+Loaded 7496 alerts
+
+set          windows with alerts  alerts
+win_attack        36          33     269
+win_benign        30           1       6
+ubu_attack        48           9      29
+ubu_benign        30          30      90
+
+Model calls needed: 394 per model x 2 model(s)
+  25/394 alerts done
+  50/394 alerts done
+  75/394 alerts done
+  100/394 alerts done
+  125/394 alerts done
+  150/394 alerts done
+  175/394 alerts done
+  200/394 alerts done
+  225/394 alerts done
+  250/394 alerts done
+  275/394 alerts done
+  300/394 alerts done
+  325/394 alerts done
+  350/394 alerts done
+  375/394 alerts done
+
+metric (overall)             mistral      claude
+detection_rate                   1.0         1.0
+false_positive_rate              1.0       0.032
+benign_rated_critical             30           0
+technique_exact_acc            0.357         0.5
+technique_family_acc           0.571       0.571
+json_parse_failures                0           0
+call_errors                        0           0
+coverage_gaps                     71          71
+
+Wrote replay_verdicts.jsonl, window_scores.csv, comparison.json

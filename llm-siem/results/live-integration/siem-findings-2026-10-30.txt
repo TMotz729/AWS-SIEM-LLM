@@ -1,0 +1,1130 @@
+2026-10-30 16:23:21 ERROR calling LLM (rule 503): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:22 ERROR calling LLM (rule 503): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:24 ERROR calling LLM (rule 510): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:24 ERROR calling LLM (rule 510): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:24 ERROR calling LLM (rule 510): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:25 ERROR calling LLM (rule 510): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:25 ERROR calling LLM (rule 60643): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:25 ERROR calling LLM (rule 60643): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:26 ERROR calling LLM (rule 510): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:26 ERROR calling LLM (rule 510): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:26 ERROR calling LLM (rule 60110): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:27 ERROR calling LLM (rule 510): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:27 ERROR calling LLM (rule 510): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:28 ERROR calling LLM (rule 510): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:28 ERROR calling LLM (rule 510): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:29 ERROR calling LLM (rule 510): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:30 ERROR calling LLM (rule 510): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:31 ERROR calling LLM (rule 510): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:31 ERROR calling LLM (rule 510): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:31 ERROR calling LLM (rule 502): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:31 ERROR calling LLM (rule 510): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:31 ERROR calling LLM (rule 510): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:32 ERROR calling LLM (rule 510): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:32 ERROR calling LLM (rule 19011): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:33 ERROR calling LLM (rule 19011): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:33 ERROR calling LLM (rule 19011): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:33 ERROR calling LLM (rule 19011): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:33 ERROR calling LLM (rule 19010): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:33 ERROR calling LLM (rule 19011): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:33 ERROR calling LLM (rule 19011): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:34 ERROR calling LLM (rule 19011): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:34 ERROR calling LLM (rule 19011): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:34 ERROR calling LLM (rule 510): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:34 ERROR calling LLM (rule 510): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:34 ERROR calling LLM (rule 510): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:41 ERROR calling LLM (rule 19004): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:23:56 ERROR calling LLM (rule 60642): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:25:41 ERROR calling LLM (rule 60642): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:27:50 ERROR calling LLM (rule 60642): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:32:49 ERROR calling LLM (rule 60642): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:33:00 ERROR calling LLM (rule 5502): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:33:00 ERROR calling LLM (rule 5501): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:33:00 ERROR calling LLM (rule 5402): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:33:10 ERROR calling LLM (rule 5501): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:33:10 ERROR calling LLM (rule 5402): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:33:10 ERROR calling LLM (rule 5502): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:33:33 ERROR calling LLM (rule 61104): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:33:39 ERROR calling LLM (rule 61138): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:33:48 ERROR calling LLM (rule 61104): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:33:51 ERROR calling LLM (rule 60642): <urlopen error [Errno 111] Connection refused>
+2026-10-30 16:42:40 RULE 60110 (User account changed) -> {
+  "severity": "medium",
+  "summary": "User account password changed on EC2 instance",
+  "attack_technique": "T1098: Account Lockout Policies",
+  "recommended_action": "Investigate the cause of the password change and ensure it was legitimate, monitor for unusual activity, and implement strong password policies."
+}
+2026-10-30 16:42:41 RULE 60109 (User account enabled or created) -> {
+  "severity": "medium",
+  "summary": "User account enabled or created detected",
+  "attack_technique": "T1098: Account Lockout Abuse",
+  "recommended_action": "Investigate the user account creation or enablement and ensure it is legitimate"
+}
+2026-10-30 16:42:43 RULE 60110 (User account changed) -> {
+  "severity": "medium",
+  "summary": "User account password changed",
+  "attack_technique": "T1098: Account Lockout Policies",
+  "recommended_action": "Investigate the user account modification and verify the legitimacy of the action"
+}
+2026-10-30 16:42:44 RULE 60106 (Windows Logon Success) -> {
+  "severity": "medium",
+  "summary": "Potential brute-force or automated login attempt detected",
+  "attack_technique": "T1078: Credential Dumping/Exfiltration",
+  "recommended_action": "Investigate the source of the login attempt and implement rate limiting or lockout policies to prevent further attempts."
+}
+2026-10-30 16:42:46 RULE 67028 (Special privileges assigned to new logon.) -> {
+  "severity": "high",
+  "summary": "New user granted administrative privileges",
+  "attack_technique": "T1484: Account Manipulation",
+  "recommended_action": "Immediately revoke the new user's administrative privileges and investigate the reason for the privilege escalation."
+}
+2026-10-30 16:44:20 RULE 60642 (Software protection service scheduled successfully.) -> {
+  "severity": "low",
+  "summary": "Software protection service scheduled successfully on EC2AMAZ-SF1BJPB",
+  "attack_technique": "none",
+  "recommended_action": "Monitor for unauthorized changes to software protection settings"
+}
+2026-10-30 16:44:29 RULE 61138 (New Windows Service Created) -> {
+  "severity": "medium",
+  "summary": "New Windows Service Created",
+  "attack_technique": "T1543.003 - Service Execution",
+  "recommended_action": "Investigate the purpose of the new service and ensure it is legitimate and necessary"
+}
+2026-10-30 16:44:31 RULE 61138 (New Windows Service Created) -> {
+  "severity": "medium",
+  "summary": "New Windows Service Created",
+  "attack_technique": "T1543.003 - Service Execution",
+  "recommended_action": "Investigate the purpose of the newly created service and ensure it is legitimate"
+}
+2026-10-30 16:45:10 RULE 506 (Wazuh agent stopped.) -> {
+  "severity": "high",
+  "summary": "Wazuh agent has stopped, potentially disrupting monitoring and alerting",
+  "attack_technique": "T1562.001 (Impair Defenses, Disable Security Software)",
+  "recommended_action": "Immediately investigate the cause of the agent stoppage and take steps to re-enable it to restore monitoring and alerting capabilities."
+}
+2026-10-30 16:45:11 RULE 503 (Wazuh agent started.) -> {
+  "severity": "low",
+  "summary": "Wazuh agent started on host EC2AMAZ-SF1BJPB",
+  "attack_technique": "none",
+  "recommended_action": "No action required, this is expected behavior of the Wazuh agent."
+}
+2026-10-30 16:45:13 RULE 92021 (Powershell was used to delete files or directories) -> {
+  "severity": "high",
+  "summary": "Powershell was used for destructive file operations (delete files or directories)",
+  "attack_technique": "T1070.004 (Data Destruction > File and Directory Wipes)",
+  "recommended_action": "Investigate the process that triggered the Powershell script and determine the intent of the action, as well as the impacted files and directories"
+}
+2026-10-30 16:45:15 RULE 92205 (Powershell process created an executable file in Windows root folder) -> {
+  "severity": "critical",
+  "summary": "Powershell created an executable file in the Windows root folder, potential T1105 (File Incident) activity",
+  "attack_technique": "T1105",
+  "recommended_action": "Investigate the executable file immediately, isolate the affected system, and perform a thorough forensic analysis"
+}
+2026-10-30 16:45:18 RULE 92066 (C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe) -> {
+  "severity": "critical",
+  "summary": "Executable SecEdit.exe found in a suspicious location, launched by PowerShell, potentially indicative of living-off-the-land attack (T1059.001)",
+  "attack_technique": "T1059.001 - Living-Off-The-Land",
+  "recommended_action": "Immediately investigate the origin of this activity and isolate the affected system if necessary."
+}
+2026-10-30 16:45:20 RULE 92021 (Powershell was used to delete files or directories) -> {
+  "severity": "high",
+  "summary": "Powershell was used for destructive file operations (delete files or directories)",
+  "attack_technique": "T1070.004 (Data Destruction > File and Directory Wipes)",
+  "recommended_action": "Investigate the process that triggered the Powershell script and determine the intention behind the file deletions"
+}
+2026-10-30 16:45:22 RULE 92205 (Powershell process created an executable file in Windows root folder) -> {
+  "severity": "critical",
+  "summary": "Critical system integrity issue detected: Unauthorized creation of an executable file in the Windows root folder by PowerShell",
+  "attack_technique": "T1105: Persistent File System Data",
+  "recommended_action": "Immediately investigate the origin of the file, isolate the affected system, and perform a thorough system scan"
+}
+2026-10-30 16:45:24 RULE 92066 (C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe) -> {
+  "severity": "critical",
+  "summary": "Executable SecEdit.exe found in a suspicious location, potentially abused for file system manipulation",
+  "attack_technique": "T1059.001 (File and Directory Discovery)",
+  "recommended_action": "Investigate the process chain and network connections, apply whitelisting, and isolate the system if necessary"
+}
+2026-10-30 16:45:26 RULE 92021 (Powershell was used to delete files or directories) -> {
+  "severity": "high",
+  "summary": "Powershell was used for destructive file deletion",
+  "attack_technique": "T1070.004 (Data Destruction > File and Directory Wipes)",
+  "recommended_action": "Investigate the process and user involved, and implement temporary restrictions on Powershell usage if necessary"
+}
+2026-10-30 16:45:28 RULE 92205 (Powershell process created an executable file in Windows root folder) -> {
+  "severity": "critical",
+  "summary": "Powershell created an executable file in the Windows root folder, potential T1105 - Executable File Writing",
+  "attack_technique": "T1105",
+  "recommended_action": "Investigate the process and executable file immediately, isolate the affected system, and perform a thorough forensic analysis."
+}
+2026-10-30 16:45:30 RULE 92066 (C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe) -> {
+  "severity": "critical",
+  "summary": "Executable SecEdit.exe found in a suspicious location, launched by PowerShell, potentially indicative of living-off-the-land attack (T1059.001)",
+  "attack_technique": "T1059.001 - Living-Off-The-Land",
+  "recommended_action": "Investigate further, isolate the system if necessary, and implement a whitelisting strategy for executables"
+}
+2026-10-30 16:45:33 RULE 92021 (Powershell was used to delete files or directories) -> {
+  "severity": "high",
+  "summary": "Powershell was used for destructive file operations (delete files or directories)",
+  "attack_technique": "T1070.004 (Data Destruction > File and Directory Wipes)",
+  "recommended_action": "Investigate the process that invoked the Powershell script and the purpose of the file deletions, and take appropriate actions to secure affected systems and data"
+}
+2026-10-30 16:45:35 RULE 92205 (Powershell process created an executable file in Windows root folder) -> {
+  "severity": "critical",
+  "summary": "Powershell created an executable file in the Windows root folder, potential T1105 - File Incident",
+  "attack_technique": "T1105 - File Incident",
+  "recommended_action": "Immediately investigate the created executable file, isolate the affected system, and perform a thorough forensic analysis."
+}
+2026-10-30 16:45:37 RULE 92066 (C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe) -> {
+  "severity": "critical",
+  "summary": "Executable SecEdit.exe found in a suspicious location, launched by PowerShell, potentially indicative of living-off-the-land (T1059.001) attack",
+  "attack_technique": "T1059.001 - Living-Off-The-Land",
+  "recommended_action": "Immediate investigation and system isolation required, gather IOCs for further analysis and response"
+}
+2026-10-30 16:45:39 RULE 92205 (Powershell process created an executable file in Windows root folder) -> {
+  "severity": "critical",
+  "summary": "Unauthorized creation of an executable file in the Windows root folder by PowerShell",
+  "attack_technique": "T1105: Command or Script Execution",
+  "recommended_action": "Immediately investigate the origin of the PowerShell process and the executable file, isolate the affected system, and perform a thorough forensic analysis."
+}
+2026-10-30 16:45:41 RULE 92021 (Powershell was used to delete files or directories) -> {
+  "severity": "high",
+  "summary": "Powershell was used for destructive file deletion",
+  "attack_technique": "T1070.004 (Data Destruction > File and Directory Wipes)",
+  "recommended_action": "Investigate the process that triggered the Powershell script and isolate the affected system"
+}
+2026-10-30 16:45:43 RULE 92066 (C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe) -> {
+  "severity": "critical",
+  "summary": "Executable SecEdit.exe found in a suspicious location, launched by PowerShell",
+  "attack_technique": "T1059.001 (Command and Scripting Interpreter)",
+  "recommended_action": "Investigate immediately, isolate the system if malicious activity is confirmed"
+}
+2026-10-30 16:45:45 RULE 92205 (Powershell process created an executable file in Windows root folder) -> {
+  "severity": "critical",
+  "summary": "Powershell created an executable file in the Windows root folder, potential T1105 - Executable File Writing",
+  "attack_technique": "T1105",
+  "recommended_action": "Investigate the executable file immediately, isolate the affected system, and perform a thorough forensic analysis."
+}
+2026-10-30 16:45:47 RULE 92021 (Powershell was used to delete files or directories) -> {
+  "severity": "high",
+  "summary": "Powershell was used for destructive file operations (delete files or directories)",
+  "attack_technique": "T1070.004 (Data Destruction > File and Directory Wipes)",
+  "recommended_action": "Investigate the process that triggered the Powershell script, and if malicious, isolate the affected system and perform a thorough forensic analysis"
+}
+2026-10-30 16:45:49 RULE 92066 (C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe) -> {
+  "severity": "critical",
+  "summary": "Executable SecEdit.exe found in a suspicious location, launched by PowerShell, potentially indicative of living-off-the-land (T1059.001) activity",
+  "attack_technique": "T1059.001 - Living-Off-The-Land",
+  "recommended_action": "Immediate investigation and isolation of the affected system"
+}
+2026-10-30 16:45:51 RULE 92021 (Powershell was used to delete files or directories) -> {
+  "severity": "high",
+  "summary": "Possible data destruction attempt via PowerShell",
+  "attack_technique": "T1070.004 (Data Destruction > File and Directory Wipes)",
+  "recommended_action": "Investigate the process that executed the PowerShell script and restore any potentially deleted data"
+}
+2026-10-30 16:45:53 RULE 92205 (Powershell process created an executable file in Windows root folder) -> {
+  "severity": "critical",
+  "summary": "Powershell created an executable file in the Windows root folder, potential for T1105 - Code Injection",
+  "attack_technique": "T1105",
+  "recommended_action": "Investigate the executable file immediately, isolate the affected system, and perform a thorough forensic analysis."
+}
+2026-10-30 16:45:55 RULE 92066 (C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe) -> {
+  "severity": "critical",
+  "summary": "Executable SecEdit.exe found in a suspicious location, launched by PowerShell",
+  "attack_technique": "T1059.001 (Command and Scripting Interpreter)",
+  "recommended_action": "Investigate immediately and isolate the affected system, as this could be an indicator of a living-off-the-land attack"
+}
+2026-10-30 16:45:57 RULE 92021 (Powershell was used to delete files or directories) -> {
+  "severity": "high",
+  "summary": "Powershell was used for destructive file/directory operations (T1070.004)",
+  "attack_technique": "T1070.004 - Data Destruction (Removal of Files or Data)",
+  "recommended_action": "Investigate the process and user involved, and if malicious, take immediate action to isolate the system and recover lost data"
+}
+2026-10-30 16:45:59 RULE 92205 (Powershell process created an executable file in Windows root folder) -> {
+  "severity": "critical",
+  "summary": "Critical system integrity issue detected: Unauthorized creation of an executable file in the Windows root folder via PowerShell",
+  "attack_technique": "T1105: Persistent File Transfer",
+  "recommended_action": "Immediately investigate the origin of the file, isolate the affected system, and perform a thorough system scan"
+}
+2026-10-30 16:46:01 RULE 92066 (C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe) -> {
+  "severity": "critical",
+  "summary": "Executable SecEdit.exe found in a suspicious location, potentially abused for file system manipulation",
+  "attack_technique": "T1059.001 (File and Directory Discovery)",
+  "recommended_action": "Investigate the process chain and network connections, isolate the host if necessary"
+}
+2026-10-30 16:46:03 RULE 92021 (Powershell was used to delete files or directories) -> {
+  "severity": "high",
+  "summary": "Powershell was used for file/directory deletion, potential data destruction",
+  "attack_technique": "T1070.004 (Data Destruction > File and Directory Wipes)",
+  "recommended_action": "Investigate the process that triggered the Powershell script, identify the affected files/directories, and restore from backup if possible"
+}
+2026-10-30 16:46:05 RULE 92205 (Powershell process created an executable file in Windows root folder) -> {
+  "severity": "critical",
+  "summary": "Powershell created an executable file in the Windows root folder, potential T1105 - Code Injection",
+  "attack_technique": "T1105",
+  "recommended_action": "Investigate the executable file immediately, isolate the affected system, and perform a thorough forensic analysis."
+}
+2026-10-30 16:46:07 RULE 92066 (C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe) -> {
+  "severity": "critical",
+  "summary": "Executable SecEdit.exe found in a suspicious location, launched by PowerShell",
+  "attack_technique": "T1059.001 (Command and Scripting Interpreter)",
+  "recommended_action": "Investigate immediately and isolate the system if malicious activity is confirmed"
+}
+2026-10-30 16:46:09 RULE 92205 (Powershell process created an executable file in Windows root folder) -> {
+  "severity": "critical",
+  "summary": "Unauthorized creation of an executable file in the Windows root folder by PowerShell",
+  "attack_technique": "T1105: Command and Scripting Interpreter",
+  "recommended_action": "Investigate the process and user account that created the file, and take appropriate actions such as isolating the system or terminating the process if malicious intent is confirmed"
+}
+2026-10-30 16:46:11 RULE 92205 (Powershell process created an executable file in Windows root folder) -> {
+  "severity": "critical",
+  "summary": "Unauthorized creation of executable file in Windows root folder by PowerShell",
+  "attack_technique": "T1105: Command and Scripting Interpreter",
+  "recommended_action": "Immediately investigate the origin of the PowerShell script and revoke any suspicious credentials involved."
+}
+2026-10-30 16:46:13 RULE 92031 (Discovery activity executed) -> {
+  "severity": "low",
+  "summary": "Discovery activity executed on EC2AMAZ-SF1BJPB",
+  "attack_technique": "T1087: Command-Line Interface (CLI) Operations",
+  "recommended_action": "Monitor for unusual patterns or repeated executions of discovery activities"
+}
+2026-10-30 16:46:14 RULE 92031 (Discovery activity executed) -> {
+  "severity": "low",
+  "summary": "Discovery activity executed on EC2AMAZ-SF1BJPB",
+  "attack_technique": "T1087: Command-Line Interface (CLI) Recon",
+  "recommended_action": "Monitor for unusual patterns or repeated discovery activities"
+}
+2026-10-30 16:46:16 RULE 92031 (Discovery activity executed) -> {
+  "severity": "low",
+  "summary": "Discovery activity executed on EC2AMAZ-SF1BJPB",
+  "attack_technique": "T1087: Command-Line Interface (CLI) Operations",
+  "recommended_action": "Monitor for unusual patterns or repeated execution of discovery commands"
+}
+2026-10-30 16:46:18 RULE 92031 (Discovery activity executed) -> {
+  "severity": "low",
+  "summary": "Discovery activity executed on EC2AMAZ-SF1BJPB",
+  "attack_technique": "T1087: Command-Line Interface (CLI) Operations",
+  "recommended_action": "Monitor for unusual activity patterns related to discovery or reconnaissance"
+}
+2026-10-30 16:46:20 RULE 92205 (Powershell process created an executable file in Windows root folder) -> {
+  "severity": "critical",
+  "summary": "Powershell created an executable file in the Windows root folder, potential for T1105 - Persistent Backdoor",
+  "attack_technique": "T1105",
+  "recommended_action": "Investigate the executable file immediately, isolate the affected system, and perform a thorough forensic analysis."
+}
+2026-10-30 16:46:22 RULE 92066 (C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe) -> {
+  "severity": "critical",
+  "summary": "Executable SecEdit.exe found in a suspicious location, launched by PowerShell, potentially indicative of living-off-the-land attack (T1059.001)",
+  "attack_technique": "T1059.001 - Living-Off-The-Land",
+  "recommended_action": "Investigate the process chain and network connections, isolate the host if necessary"
+}
+2026-10-30 16:51:02 RULE 5715 (sshd: authentication success.) -> {
+  "severity": "medium",
+  "summary": "Authentication success via SSH with public key",
+  "attack_technique": "T1078: Credential Actions: Account Modification (SSH Key), T1021: Credential Actions: Obtain by Dumping/Dumping Credentials (SSH Key)",
+  "recommended_action": "Investigate the source IP (10.20.1.187) and user (ubuntu) for potential unauthorized access. Review SSH key management policies and consider rotating keys or implementing additional security measures."
+}
+2026-10-30 16:51:04 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Potential brute-force or automated login attempt detected",
+  "attack_technique": "T1078: Credential Dumping/Exfiltration",
+  "recommended_action": "Investigate the source IP and user credentials involved, and consider rate-limiting or locking out accounts after a certain number of failed attempts."
+}
+2026-10-30 16:51:06 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "User 'ubuntu' initiated a new login session",
+  "attack_technique": "T1078: Indirect Username Impersonation",
+  "recommended_action": "Investigate user activity and ensure strong password policies are in place"
+}
+2026-10-30 16:51:08 RULE 52002 (Apparmor DENIED) -> {
+  "severity": "medium",
+  "summary": "AppArmor denied access to a file",
+  "attack_technique": "T1132: File and Directory Traversal",
+  "recommended_action": "Investigate the process (who command in this case) that attempted to access the denied file and verify if it's legitimate or not. If not, take appropriate measures to secure the system."
+}
+2026-10-30 16:51:23 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized user session opened using sudo as root",
+  "attack_technique": "T1078: Indirect User Access",
+  "recommended_action": "Investigate user 'ubuntu' (uid=1000) and verify if this access was intended. Implement stricter sudo policies and monitor sudo usage."
+}
+2026-10-30 16:51:25 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the cause and revoke the compromised account's access, implement temporary access controls, and initiate a system forensic analysis."
+}
+2026-10-30 16:51:27 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for abnormal session activity or repeated session closures"
+}
+2026-10-30 16:51:28 RULE 5901 (New group added to the system.) -> {
+  "severity": "medium",
+  "summary": "New group created on the system",
+  "attack_technique": "Group Creation/Modification (T1078)",
+  "recommended_action": "Investigate the purpose and members of the newly created group"
+}
+2026-10-30 16:51:30 RULE 5902 (New user added to the system.) -> {
+  "severity": "medium",
+  "summary": "New user account creation detected",
+  "attack_technique": "T1136: Account Modification",
+  "recommended_action": "Investigate the purpose of the new account and ensure it is legitimate"
+}
+2026-10-30 16:51:34 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user 'ubuntu' as 'root'",
+  "attack_technique": "T1078: Indirect User Access",
+  "recommended_action": "Investigate user 'ubuntu' privileges and audit sudo usage"
+}
+2026-10-30 16:51:36 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user 'ubuntu' as 'root'",
+  "attack_technique": "T1078: Indirect User Access",
+  "recommended_action": "Investigate user 'ubuntu' privileges and audit sudo usage"
+}
+2026-10-30 16:51:38 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized user gained root access through sudo",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the incident, revoke the user's access, and analyze the system for potential malware or further unauthorized access."
+}
+2026-10-30 16:51:40 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User session for root user closed via sudo",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or multiple consecutive session closures"
+}
+2026-10-30 16:51:41 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or repeated session closures"
+}
+2026-10-30 16:51:43 RULE 5555 (PAM: User changed password.) -> {
+  "severity": "medium",
+  "summary": "Password change event detected for user 'labvictim'",
+  "attack_technique": "Credential Access (T1078)",
+  "recommended_action": "Investigate user account activity and monitor for possible account takeover attempts"
+}
+2026-10-30 16:51:44 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user 'ubuntu' as 'root'",
+  "attack_technique": "T1078: Indirect User Access",
+  "recommended_action": "Investigate user 'ubuntu' privileges and audit sudo usage"
+}
+2026-10-30 16:51:46 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the cause of the unauthorized root access and secure the system by revoking the offending user's sudo privileges and changing root password."
+}
+2026-10-30 16:51:48 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the cause and revoke the compromised credentials, implement temporary whitelisting of allowed commands for sudo, and review system logs for any suspicious activities."
+}
+2026-10-30 16:51:50 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for abnormal session activity or repeated closures"
+}
+2026-10-30 16:51:52 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the source of this unauthorized root access and take appropriate action to secure the system, such as locking the account used, changing root password, and investigating potential intrusion."
+}
+2026-10-30 16:51:53 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User session for root user closed via sudo",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or multiple consecutive session closures"
+}
+2026-10-30 16:51:55 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user 'ubuntu' as 'root'",
+  "attack_technique": "T1078: Indirect User Access",
+  "recommended_action": "Investigate user 'ubuntu' privileges and audit sudo usage"
+}
+2026-10-30 16:51:57 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate and revoke the user's sudo privileges, change all affected user's passwords, and investigate the cause of the privilege escalation."
+}
+2026-10-30 16:51:59 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user 'ubuntu' as 'root'",
+  "attack_technique": "T1078: Account Manipulation",
+  "recommended_action": "Investigate user 'ubuntu' privileges and audit sudo usage"
+}
+2026-10-30 16:52:00 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User session for root user closed via sudo",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or multiple consecutive session closures"
+}
+2026-10-30 16:52:05 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user 'ubuntu' as 'root'",
+  "attack_technique": "T1078: Indirect User Access",
+  "recommended_action": "Investigate user 'ubuntu' privileges and audit sudo usage"
+}
+2026-10-30 16:52:06 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for abnormal session activity or repeated closures"
+}
+2026-10-30 16:52:08 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the source of the unauthorized root access and revoke the involved credentials if necessary."
+}
+2026-10-30 16:52:10 RULE 5555 (PAM: User changed password.) -> {
+  "severity": "medium",
+  "summary": "Password change event detected for user 'labvictim'",
+  "attack_technique": "Credential Access: Brute Force (T1076)",
+  "recommended_action": "Investigate the user account and session, monitor for unusual activity, and enforce strong password policies."
+}
+2026-10-30 16:52:39 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user 'ubuntu' as 'root'",
+  "attack_technique": "T1078: Indirect User Access",
+  "recommended_action": "Investigate user 'ubuntu' privileges and audit sudo usage"
+}
+2026-10-30 16:52:40 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system operation)",
+  "recommended_action": "Monitor for unusual patterns or repeated session closures"
+}
+2026-10-30 16:52:42 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the cause and revoke the suspicious user's access, implement multi-factor authentication for root access."
+}
+2026-10-30 16:53:12 RULE 92217 (Executable dropped in Windows root folder) -> {
+  "severity": "high",
+  "summary": "Executable dropped in Windows root folder, potential for system compromise",
+  "attack_technique": "T1570: Executable File Placement/Spearphishing Attachment",
+  "recommended_action": "Immediate investigation and removal of the dropped executable, and review system permissions for potential vulnerabilities"
+}
+2026-10-30 17:06:14 RULE 60111 (User account disabled or deleted) -> {
+  "severity": "high",
+  "summary": "User account disable or deletion detected (T1098, T1531)",
+  "attack_technique": "Account Manipulation (T1098, T1531)",
+  "recommended_action": "Investigate the reason for the account change and verify the integrity of the system"
+}
+2026-10-30 17:06:16 RULE 60110 (User account changed) -> {
+  "severity": "medium",
+  "summary": "User account password changed on EC2AMAZ-SF1BJPB",
+  "attack_technique": "T1098: Account Lockout Policies",
+  "recommended_action": "Investigate the reason for the password change and ensure it was legitimate, monitor for unusual activity, and implement strong password policies."
+}
+2026-10-30 17:06:17 RULE 60110 (User account changed) -> {
+  "severity": "medium",
+  "summary": "User account password changed",
+  "attack_technique": "T1098: Account Lockout Policies",
+  "recommended_action": "Investigate the user account modification and verify if it was a legitimate action or a potential compromise"
+}
+2026-10-30 17:06:19 RULE 60137 (Windows User Logoff) -> {
+  "severity": "low",
+  "summary": "Windows User Logoff event detected",
+  "attack_technique": "none",
+  "recommended_action": "Monitor for unusual logoff patterns or potential account takeover attempts"
+}
+2026-10-30 17:08:12 RULE 92217 (Executable dropped in Windows root folder) -> {
+  "severity": "high",
+  "summary": "Executable dropped in Windows root folder, potential lateral movement or privilege escalation",
+  "attack_technique": "T1570: Lateral Movement",
+  "recommended_action": "Investigate the dropped executable, isolate the affected host if necessary, and apply appropriate security controls to prevent further unauthorized access"
+}
+2026-10-30 17:11:23 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User session closure on SSHD",
+  "attack_technique": "None (normal user activity)",
+  "recommended_action": "Monitor for abnormal session closures or repeated failed login attempts"
+}
+2026-10-30 17:11:25 RULE 52002 (Apparmor DENIED) -> {
+  "severity": "medium",
+  "summary": "Apparmor denied access to file /usr/share/coreutils/locales/uucore/en-US.ftl",
+  "attack_technique": "T1140: File and Directory Traversal",
+  "recommended_action": "Investigate the process (pid=2146) and user (comm=who) attempting to access the denied file to determine if it's a legitimate action or a potential security threat"
+}
+2026-10-30 17:11:28 RULE 5760 (sshd: authentication failed.) -> {
+  "severity": "medium",
+  "summary": "Authentication failure occurred on SSH service for IP 10.20.3.185",
+  "attack_technique": "T1110.001 (Brute Force), T1021.004 (Credential Stuffing)",
+  "recommended_action": "Investigate the source IP (10.20.1.240) and review login attempts to determine if this is a brute force or credential stuffing attack. Implement rate limiting or lockout policies for SSH service."
+}
+2026-10-30 17:11:30 RULE 5760 (sshd: authentication failed.) -> {
+  "severity": "medium",
+  "summary": "Authentication failure on SSH service",
+  "attack_technique": "T1110.001 (Brute Force), T1021.004 (Credential Stuffing)",
+  "recommended_action": "Investigate potential brute force or credential stuffing attack, adjust SSH rate limits, and review login failure policies."
+}
+2026-10-30 17:11:33 RULE 5760 (sshd: authentication failed.) -> {
+  "severity": "medium",
+  "summary": "Authentication failure detected on SSH service",
+  "attack_technique": "T1110.001 (Brute Force), T1021.004 (Credential Stuffing)",
+  "recommended_action": "Investigate the source IP (10.20.1.240) and review login attempts to identify potential threats. Consider implementing rate limiting or lockout policies for the SSH service."
+}
+2026-10-30 17:11:35 RULE 5760 (sshd: authentication failed.) -> {
+  "severity": "medium",
+  "summary": "Authentication failure on SSH service",
+  "attack_technique": "T1110.001 (Brute Force), T1021.004 (Credential Stuffing)",
+  "recommended_action": "Investigate the source IP (10.20.1.240) and review password policies to prevent credential stuffing attacks"
+}
+2026-10-30 17:12:33 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system operation)",
+  "recommended_action": "Monitor for unusual patterns or repeated session closures"
+}
+2026-10-30 17:12:35 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user 'ubuntu' as 'root'",
+  "attack_technique": "T1078: Indirect User Access",
+  "recommended_action": "Investigate user 'ubuntu' privileges and audit sudo usage"
+}
+2026-10-30 17:12:37 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Critical privilege escalation detected via sudo to root",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the cause and revoke the compromised account's privileges"
+}
+2026-10-30 17:13:39 RULE 5557 (unix_chkpwd: Password check failed.) -> {
+  "severity": "critical",
+  "summary": "Failed password check for user (labvictim) indicates potential brute-force or password guessing attack",
+  "attack_technique": "T1110.001: Brute Force",
+  "recommended_action": "Immediately investigate and lock the affected account, review login attempts, and implement rate limiting or account lockout policies."
+}
+2026-10-30 17:13:41 RULE 5503 (PAM: User login failed.) -> {
+  "severity": "medium",
+  "summary": "Failed user login attempt via SSH",
+  "attack_technique": "T1110.001: Brute Force",
+  "recommended_action": "Investigate the source IP (10.20.1.240) and review account lockout policies."
+}
+2026-10-30 17:13:43 RULE 5760 (sshd: authentication failed.) -> {
+  "severity": "medium",
+  "summary": "Authentication failure on SSH service for IP 10.20.1.240",
+  "attack_technique": "T1110.001 (Brute Force), T1021.004 (Credential Stuffing)",
+  "recommended_action": "Investigate potential brute force or credential stuffing attack, consider rate limiting and implementing stronger authentication policies."
+}
+2026-10-30 17:14:29 RULE 5715 (sshd: authentication success.) -> {
+  "severity": "medium",
+  "summary": "Authentication success via SSH detected",
+  "attack_technique": "T1078: Credential Access (SSH)",
+  "recommended_action": "Investigate the source IP (10.20.1.240) and verify the legitimacy of the user 'labvictim'"
+}
+2026-10-30 17:14:31 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Potential brute-force or password guessing attempt detected",
+  "attack_technique": "T1078: Credential Dumping/Exfiltration",
+  "recommended_action": "Investigate user and session, review login attempts and failed attempts, and consider adjusting account lockout policies if necessary"
+}
+2026-10-30 17:14:33 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "User session opened via PAM",
+  "attack_technique": "T1078: Indirect Username Impersonation",
+  "recommended_action": "Investigate user activity and validate the need for this session"
+}
+2026-10-30 17:14:35 RULE 52002 (Apparmor DENIED) -> {
+  "severity": "medium",
+  "summary": "AppArmor denied access to a file",
+  "attack_technique": "T1133.007 - Signed Executable File or Library Manipulation",
+  "recommended_action": "Investigate the process (comm: 'who') that attempted to access the file and verify if it's legitimate. If unsure, isolate the system or the affected process."
+}
+2026-10-30 17:15:28 RULE 60642 (Software protection service scheduled successfully.) -> {
+  "severity": "low",
+  "summary": "Software protection service scheduled successfully on EC2AMAZ-SF1BJPB",
+  "attack_technique": "none",
+  "recommended_action": "Monitor for unauthorized changes to software protection settings"
+}
+2026-10-30 17:17:47 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user 'ubuntu' as 'root'",
+  "attack_technique": "T1078: Indirect User Access",
+  "recommended_action": "Investigate user 'ubuntu' privileges and audit sudo usage"
+}
+2026-10-30 17:17:49 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or repeated session closures"
+}
+2026-10-30 17:17:51 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized user gained root access using sudo",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the cause and revoke the user's sudo privileges, also check system logs for any other suspicious activities"
+}
+2026-10-30 17:18:28 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user 'labvictim' as 'root'",
+  "attack_technique": "T1078: Command and Scripting Interpreter",
+  "recommended_action": "Investigate user 'labvictim' privileges and audit sudo usage"
+}
+2026-10-30 17:18:30 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or repeated session closures"
+}
+2026-10-30 17:18:32 RULE 5403 (First time user executed sudo.) -> {
+  "severity": "medium",
+  "summary": "First-time user execution of sudo command potentially indicates privilege escalation attempt",
+  "attack_technique": "T1548.003 - Privilege Escalation",
+  "recommended_action": "Investigate the user 'labvictim' and the purpose of the 'backdoor' user creation"
+}
+2026-10-30 17:18:34 RULE 5901 (New group added to the system.) -> {
+  "severity": "medium",
+  "summary": "New group 'backdoor' created on IP 10.20.3.185",
+  "attack_technique": "Group Creation (T1078)",
+  "recommended_action": "Investigate the purpose of the new group, verify if it's intended and if it requires special privileges"
+}
+2026-10-30 17:18:36 RULE 5902 (New user added to the system.) -> {
+  "severity": "medium",
+  "summary": "New user added to the system potentially for unauthorized access (T1136 - Account Manipulation)",
+  "attack_technique": "T1136",
+  "recommended_action": "Investigate the user account creation, verify the need for this account, and monitor its activities closely."
+}
+2026-10-30 17:18:37 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user labvictim as root",
+  "attack_technique": "T1078: Indirect User Access",
+  "recommended_action": "Investigate user account 'labvictim' and review sudo access configuration"
+}
+2026-10-30 17:18:40 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the cause of the unauthorized root access and take appropriate action to secure the system, such as locking the account, resetting passwords, and reviewing system logs for any suspicious activity."
+}
+2026-10-30 17:18:41 RULE 5555 (PAM: User changed password.) -> {
+  "severity": "medium",
+  "summary": "Password change detected for a potentially suspicious account",
+  "attack_technique": "Credential Access: Brute Force (T1078)",
+  "recommended_action": "Investigate the user account 'backdoor' for any unusual activity and monitor it closely"
+}
+2026-10-30 17:18:43 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or repeated session closures"
+}
+2026-10-30 17:18:45 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized user gained root access using sudo",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the cause, revoke the user's sudo privileges, and implement additional security measures to prevent further unauthorized access"
+}
+2026-10-30 17:18:46 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user labvictim as root",
+  "attack_technique": "T1078: Command and Scripting Interpreter",
+  "recommended_action": "Investigate user activity and review sudoers configuration"
+}
+2026-10-30 17:18:48 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or repeated session closures"
+}
+2026-10-30 17:19:08 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for abnormal session activity or repeated closures"
+}
+2026-10-30 17:19:10 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate and revoke the user's sudo privileges, and perform a system audit to determine the cause and extent of the privilege escalation."
+}
+2026-10-30 17:19:12 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user 'ubuntu' as 'root'",
+  "attack_technique": "T1078: Indirect User Access",
+  "recommended_action": "Investigate user 'ubuntu' privileges and audit sudo usage"
+}
+2026-10-30 17:20:26 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or repeated session closures"
+}
+2026-10-30 17:20:28 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Critical privilege escalation detected via sudo to root",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the root cause and revoke the compromised account's privileges"
+}
+2026-10-30 17:20:30 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user 'ubuntu' as 'root'",
+  "attack_technique": "T1078: Indirect User Access",
+  "recommended_action": "Investigate user 'ubuntu' privileges and audit sudo usage"
+}
+2026-10-30 17:22:07 RULE 92201 (C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder) -> {
+  "severity": "high",
+  "summary": "Powershell script creation detected in Temp or User data folders",
+  "attack_technique": "T1105: Command and Script Injection",
+  "recommended_action": "Investigate the purpose of the created script and ensure it is legitimate, implement whitelisting for Powershell executables and restrict user permissions."
+}
+2026-10-30 17:22:08 RULE 60110 (User account changed) -> {
+  "severity": "medium",
+  "summary": "User account password changed",
+  "attack_technique": "T1098: Account Lockout Policies",
+  "recommended_action": "Investigate the reason for the password change and verify if it was legitimate or a potential compromise"
+}
+2026-10-30 17:22:10 RULE 60109 (User account enabled or created) -> {
+  "severity": "medium",
+  "summary": "User account enabled or created detected",
+  "attack_technique": "T1098: Account Lockout Abuse",
+  "recommended_action": "Investigate the user account creation or enabling event and ensure it was legitimate"
+}
+2026-10-30 17:22:11 RULE 60110 (User account changed) -> {
+  "severity": "medium",
+  "summary": "User account password changed",
+  "attack_technique": "T1098: Account Lockout Policies",
+  "recommended_action": "Investigate the user account modification and verify if it was a legitimate action or a potential compromise"
+}
+2026-10-30 17:22:13 RULE 60106 (Windows Logon Success) -> {
+  "severity": "medium",
+  "summary": "Potential brute-force or automated login attempt detected",
+  "attack_technique": "T1078: Credential Dumping/Exfiltration",
+  "recommended_action": "Investigate the source of the login attempt and implement rate limiting or lockout policies to prevent further attempts."
+}
+2026-10-30 17:22:15 RULE 67028 (Special privileges assigned to new logon.) -> {
+  "severity": "high",
+  "summary": "New user granted special privileges (T1484 - Account Manipulation)",
+  "attack_technique": "T1484: Account Manipulation",
+  "recommended_action": "Immediately revoke the newly granted privileges, investigate the user account and the reason for this action, and implement least privilege principles."
+}
+2026-10-30 17:22:26 RULE 92033 (Discovery activity spawned via powershell execution) -> {
+  "severity": "medium",
+  "summary": "Powershell execution detected, potentially used for command execution (T1087) and privilege escalation (T1059.001)",
+  "attack_technique": "T1087: Command and Scripting Interpreter, T1059.001: PowerShell",
+  "recommended_action": "Investigate the purpose of the Powershell execution and ensure it is legitimate, apply appropriate access controls and whitelist allowed scripts."
+}
+2026-10-30 17:22:28 RULE 92033 (Discovery activity spawned via powershell execution) -> {
+  "severity": "medium",
+  "summary": "Powershell execution discovered, potentially used for command execution (T1087) and privilege escalation (T1059.001)",
+  "attack_technique": ["T1087: Command-Line Interface", "T1059.001: Command and Scripting Interpreter"],
+  "recommended_action": "Investigate the purpose of the Powershell execution and ensure it's legitimate; if not, isolate the affected system and remediate the issue."
+}
+2026-10-30 17:22:30 RULE 92039 (A net.exe account discovery command was initiated) -> {
+  "severity": "medium",
+  "summary": "Potential lateral movement attempt detected via net.exe command",
+  "attack_technique": "T1087: Command and Scripting Interpreter",
+  "recommended_action": "Investigate the user account and purpose of the net.exe command, and implement least privilege principles to minimize potential impact"
+}
+2026-10-30 17:22:32 RULE 92031 (Discovery activity executed) -> {
+  "severity": "low",
+  "summary": "Discovery activity executed on EC2AMAZ-SF1BJPB",
+  "attack_technique": "T1087: Command-Line Interface (CLI) Operations",
+  "recommended_action": "Monitor for unusual patterns of discovery activity and investigate further if any suspicious behavior is detected."
+}
+2026-10-30 17:22:34 RULE 60160 (Domain Users Group Changed) -> {
+  "severity": "medium",
+  "summary": "Domain Users Group changed on host EC2AMAZ-SF1BJPB",
+  "attack_technique": "T1484: Account Modification",
+  "recommended_action": "Investigate the reason for the group change and verify the integrity of the system"
+}
+2026-10-30 17:22:35 RULE 60109 (User account enabled or created) -> {
+  "severity": "medium",
+  "summary": "User account enabled or created detected",
+  "attack_technique": "T1098: Account Lockout Abuse",
+  "recommended_action": "Investigate the user account creation or enabling event and ensure it is legitimate"
+}
+2026-10-30 17:22:37 RULE 60109 (User account enabled or created) -> {
+  "severity": "medium",
+  "summary": "User account enabled or created detected",
+  "attack_technique": "T1098: Account Manipulation",
+  "recommended_action": "Investigate the user account creation or enabling event and verify its legitimacy"
+}
+2026-10-30 17:22:39 RULE 60110 (User account changed) -> {
+  "severity": "medium",
+  "summary": "User account password changed",
+  "attack_technique": "T1098: Account Lockout Policies",
+  "recommended_action": "Investigate the user account modification, check for any signs of unauthorized access and review the user's recent activities."
+}
+2026-10-30 17:22:40 RULE 60170 (Users Group Changed) -> {
+  "severity": "medium",
+  "summary": "User group changes detected",
+  "attack_technique": "Account Manipulation (T1484)",
+  "recommended_action": "Investigate the user account and group changes, ensure they are legitimate and implement least privilege principles."
+}
+2026-10-30 17:22:42 RULE 60154 (Administrators Group Changed) -> {
+  "severity": "medium",
+  "summary": "Administrators Group Modification Detected",
+  "attack_technique": "T1484: Account Modification",
+  "recommended_action": "Investigate the user who made the change and verify the necessity of the action"
+}
+2026-10-30 17:22:57 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the cause and revoke the user's sudo privileges if unauthorized"
+}
+2026-10-30 17:22:58 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user 'ubuntu' as 'root'",
+  "attack_technique": "T1078: Indirect User Access",
+  "recommended_action": "Investigate user 'ubuntu' privileges and audit sudo usage"
+}
+2026-10-30 17:23:00 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or multiple consecutive session closures"
+}
+2026-10-30 17:23:12 RULE 92217 (Executable dropped in Windows root folder) -> {
+  "severity": "high",
+  "summary": "Executable dropped in Windows root folder, potential data integrity and system compromise",
+  "attack_technique": "T1570: Data Staged (Remote)",
+  "recommended_action": "Investigate the dropped executable, isolate the affected system, and perform a thorough system scan"
+}
+2026-10-30 17:26:11 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "A new session for user 'root' was opened via sudo",
+  "attack_technique": "T1078: Indirect Username Impersonation",
+  "recommended_action": "Investigate the user 'labvictim' and the purpose of the root session"
+}
+2026-10-30 17:26:13 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the cause and revoke the user's sudo privileges if unauthorized access is confirmed"
+}
+2026-10-30 17:26:14 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or repeated session closures"
+}
+2026-10-30 17:26:19 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user 'labvictim' as 'root'",
+  "attack_technique": "T1078: Indirect User Access",
+  "recommended_action": "Investigate user 'labvictim' privileges and audit sudo usage"
+}
+2026-10-30 17:26:21 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the cause and revoke the compromised account's privileges, change the root password, and perform a system scan for potential malware."
+}
+2026-10-30 17:26:23 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or repeated session closures"
+}
+2026-10-30 17:26:29 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user labvictim as root",
+  "attack_technique": "T1078: Indirect User Access",
+  "recommended_action": "Investigate user 'labvictim' privileges and audit sudo usage"
+}
+2026-10-30 17:26:31 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or repeated session closures"
+}
+2026-10-30 17:26:33 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the cause and revoke the involved user's sudo privileges, also check system logs for any other suspicious activities."
+}
+2026-10-30 17:27:23 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the cause of the unauthorized root access and revoke the involved credentials if necessary."
+}
+2026-10-30 17:27:24 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed.",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or repeated session closures."
+}
+2026-10-30 17:27:26 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user 'ubuntu' as 'root'",
+  "attack_technique": "T1078: Indirect User Access",
+  "recommended_action": "Investigate user 'ubuntu' privileges and audit sudo usage"
+}
+2026-10-30 17:29:15 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or repeated session closures"
+}
+2026-10-30 17:29:17 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo detected",
+  "attack_technique": "T1078: Indirect User Access",
+  "recommended_action": "Investigate user 'labvictim' and review sudo access policies"
+}
+2026-10-30 17:29:19 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the cause of the unauthorized root access and take appropriate action to secure the system, such as resetting the root password and reviewing user permissions."
+}
+2026-10-30 17:29:20 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user 'labvictim' as 'root'",
+  "attack_technique": "T1078: Indirect User Name Impersonation",
+  "recommended_action": "Investigate user 'labvictim' privileges and audit sudo usage"
+}
+2026-10-30 17:29:22 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the cause of the unauthorized root access and take appropriate actions to secure the system"
+}
+2026-10-30 17:29:24 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or repeated session closures"
+}
+2026-10-30 17:29:25 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user 'labvictim' as 'root'",
+  "attack_technique": "T1078: Indirect User Name Impersonation",
+  "recommended_action": "Investigate user 'labvictim' privileges and audit sudo usage"
+}
+2026-10-30 17:29:27 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the cause of the unauthorized root access and take appropriate action to secure the system"
+}
+2026-10-30 17:29:29 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User session for root user closed via sudo",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or multiple sessions closures in a short period"
+}
+2026-10-30 17:29:31 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Medium severity: Unauthorized use of sudo by user labvictim as root",
+  "attack_technique": "T1078: Indirect User Access",
+  "recommended_action": "Investigate user 'labvictim' privileges and monitor their activities closely"
+}
+2026-10-30 17:29:32 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User session for root user closed via sudo",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or multiple consecutive session closures"
+}
+2026-10-30 17:29:34 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the cause of the unauthorized root access and take appropriate action to secure the system, such as disabling the offending user account, resetting root password, and reviewing system logs for any suspicious activity."
+}
+2026-10-30 17:29:36 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user 'labvictim' as 'root'",
+  "attack_technique": "T1078: Indirect User Access",
+  "recommended_action": "Investigate user 'labvictim' privileges and audit sudo usage"
+}
+2026-10-30 17:29:38 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the cause of the unauthorized root access and take appropriate action to secure the system, such as resetting the root password and reviewing user permissions."
+}
+2026-10-30 17:29:39 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or repeated session closures"
+}
+2026-10-30 17:33:45 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User session closed on IP 10.20.3.185 via SSH",
+  "attack_technique": "None (normal user activity)",
+  "recommended_action": "Monitor for unusual patterns or multiple consecutive session closures"
+}
+2026-10-30 17:37:20 RULE 60642 (Software protection service scheduled successfully.) -> {
+  "severity": "low",
+  "summary": "Software protection service scheduled successfully on EC2AMAZ-SF1BJPB",
+  "attack_technique": "none",
+  "recommended_action": "Monitor for unusual changes in the scheduled tasks, as this could indicate an attempt to enforce unauthorized software."
+}
+2026-10-30 17:38:13 RULE 92217 (Executable dropped in Windows root folder) -> {
+  "severity": "high",
+  "summary": "Executable dropped in Windows root folder, potential lateral movement or privilege escalation",
+  "attack_technique": "T1570: Lateral Movement",
+  "recommended_action": "Investigate the dropped executable, isolate the affected host if necessary, and apply appropriate security controls to prevent further unauthorized access."
+}
+2026-10-30 17:38:32 RULE 92033 (Discovery activity spawned via powershell execution) -> {
+  "severity": "medium",
+  "summary": "Powershell execution detected, potentially used for command execution (T1087) and privilege escalation (T1059.001)",
+  "attack_technique": ["T1087: Command-Line Interface", "T1059.001: PowerShell"],
+  "recommended_action": "Investigate the purpose of the Powershell execution and ensure it is legitimate; if not, take appropriate action to remove the threat."
+}
+2026-10-30 17:38:34 RULE 92039 (A net.exe account discovery command was initiated) -> {
+  "severity": "medium",
+  "summary": "Potential lateral movement attempt detected via net.exe command",
+  "attack_technique": "T1087: Command and Scripting Interpreter",
+  "recommended_action": "Investigate the user account and purpose of the net.exe command, and implement network segmentation to limit potential impact"
+}
+2026-10-30 17:38:48 RULE 61104 (Service startup type was changed) -> {
+  "severity": "medium",
+  "summary": "Service startup type modification detected",
+  "attack_technique": "T1078 - Persistent Credential Management: Local Credentials/Configuration",
+  "recommended_action": "Investigate the reason for the service startup type change and ensure it is legitimate"
+}
+2026-10-30 17:41:10 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user 'ubuntu' as 'root'",
+  "attack_technique": "T1078: Indirect User Name Impersonation",
+  "recommended_action": "Investigate user 'ubuntu' privileges and audit sudo usage"
+}
+2026-10-30 17:41:12 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or repeated session closures"
+}
+2026-10-30 17:41:14 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the cause, revoke the user's sudo privileges, and secure the system"
+}
+2026-10-30 17:42:32 RULE 5502 (PAM: Login session closed.) -> {
+  "severity": "low",
+  "summary": "User root's sudo session closed",
+  "attack_technique": "None (normal system activity)",
+  "recommended_action": "Monitor for unusual patterns or repeated session closures"
+}
+2026-10-30 17:42:34 RULE 5501 (PAM: Login session opened.) -> {
+  "severity": "medium",
+  "summary": "Unauthorized use of sudo by user 'ubuntu' as 'root'",
+  "attack_technique": "T1078: Indirect User Access",
+  "recommended_action": "Investigate user 'ubuntu' privileges and audit sudo usage"
+}
+2026-10-30 17:42:36 RULE 5402 (Successful sudo to ROOT executed.) -> {
+  "severity": "critical",
+  "summary": "Unauthorized root access via sudo detected",
+  "attack_technique": "T1548.003: Privilege Escalation",
+  "recommended_action": "Immediately investigate the cause of the unauthorized root access and take appropriate action to secure the system"
+}

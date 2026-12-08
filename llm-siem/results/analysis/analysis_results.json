@@ -1,0 +1,64 @@
+{
+  "claude": {
+    "speed_s": {
+      "mean": 2.52,
+      "median": 2.42,
+      "p90": 3.02,
+      "calls": 394
+    },
+    "hallucination": {
+      "verdicts_naming_a_technique": 358,
+      "any_hallucination": 6,
+      "rate": 0.017,
+      "nonexistent_id": 0,
+      "retired_id": 0,
+      "wrong_name_for_real_id": 6,
+      "tactic_given_as_name": 0,
+      "name_without_id": 0
+    },
+    "severity": {
+      "windows": 73,
+      "exact": 40,
+      "over_called": 30,
+      "under_called": 3,
+      "exact_rate": 0.548,
+      "mean_abs_error_levels": 0.6
+    },
+    "consistency": {
+      "repeated_groups": 97,
+      "same_answer_every_time": 96,
+      "rate": 0.99
+    }
+  },
+  "mistral": {
+    "speed_s": {
+      "mean": 1.94,
+      "median": 1.95,
+      "p90": 2.29,
+      "calls": 394
+    },
+    "hallucination": {
+      "verdicts_naming_a_technique": 361,
+      "any_hallucination": 332,
+      "rate": 0.92,
+      "nonexistent_id": 0,
+      "retired_id": 2,
+      "wrong_name_for_real_id": 222,
+      "tactic_given_as_name": 110,
+      "name_without_id": 0
+    },
+    "severity": {
+      "windows": 73,
+      "exact": 12,
+      "over_called": 61,
+      "under_called": 0,
+      "exact_rate": 0.164,
+      "mean_abs_error_levels": 2.08
+    },
+    "consistency": {
+      "repeated_groups": 97,
+      "same_answer_every_time": 94,
+      "rate": 0.969
+    }
+  }
+}

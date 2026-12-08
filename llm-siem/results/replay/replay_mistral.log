@@ -1,0 +1,39 @@
+nohup: ignoring input
+Loaded 7446 alerts
+
+set          windows with alerts  alerts
+win_attack        36          36     305
+win_benign        30           1       6
+ubu_attack        48          11      37
+ubu_benign        30          30      90
+
+Model calls needed: 438 per model x 1 model(s)
+  25/438 alerts done
+  50/438 alerts done
+  75/438 alerts done
+  100/438 alerts done
+  125/438 alerts done
+  150/438 alerts done
+  175/438 alerts done
+  200/438 alerts done
+  225/438 alerts done
+  250/438 alerts done
+  275/438 alerts done
+  300/438 alerts done
+  325/438 alerts done
+  350/438 alerts done
+  375/438 alerts done
+  400/438 alerts done
+  425/438 alerts done
+
+metric (overall)             mistral
+detection_rate                   1.0
+false_positive_rate              1.0
+benign_rated_critical             30
+technique_exact_acc            0.319
+technique_family_acc           0.511
+json_parse_failures                0
+call_errors                        0
+coverage_gaps                     66
+
+Wrote replay_verdicts.jsonl, window_scores.csv, comparison.json
