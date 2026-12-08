@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/36062398/README.md)
 # LLM-SIEM: LLMs as First-Pass Analysts in a Cloud SIEM
 
 Code from my independent study at Mount Saint Mary College (Fall 2026). I integrated a self-hosted Mistral-7B model into a Wazuh SIEM on AWS, attacked the lab with labeled Atomic Red Team techniques, and compared Mistral against Claude Sonnet 5.5 on the same alerts for accuracy, hallucination, prompt injection, and data disclosure.
@@ -113,3 +114,4 @@ Atomic Red Team runs real attacker techniques. Only run it against machines you 
 
 - The secrets in `risk_tests.py` are fake values planted for the disclosure test. They are not real credentials.
 - `Run-WindowsAtomics.ps1` ships with an empty `$Tests` list. Add tests as `"TECHNIQUE:TESTNUMBER"`.
+- The Windows tests on November 6 were not run with this version of the script. The Atomic Red Team execution log on the Windows victim is the record of what ran. `win_atomic_manifest_full.csv` lists three T1070.001 (clear event logs) runs that never executed: they have zero duration and no entry in that log. The paper excludes them, so it reports 81 attack runs. `comparison.json` and `window_scores.csv` still count those three windows as coverage gaps (71 instead of 68).
